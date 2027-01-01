@@ -1,0 +1,8 @@
+{
+  "name": "Falcon Wings Airways",
+  "description": "Fly with Pride, Arrive with Joy: Luxury international air travel, SkyAssist concierge, flight status, seat reservation, and passenger services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
